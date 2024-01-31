@@ -1,4 +1,7 @@
 17 & 19/01/2024
 
 ## INTRODUCCIÓN A LOS SISTEMAS POSIX 🖥️ ☄️ 
+
+
+
 ## XXXX
