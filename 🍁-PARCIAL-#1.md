@@ -24,3 +24,8 @@ Un script es un conjunto de instrucciones o comandos escritos en un lenguaje de 
 Los scripts son comúnmente utilizados para automatizar procesos en sistemas informáticos, realizar tareas repetitivas, manipular archivos, gestionar recursos del sistema, entre otras funciones. Los lenguajes de scripting, como Bash, Python, Perl, JavaScript, y muchos otros, son comúnmente utilizados para escribir scripts.
 
 Un aspecto clave de los scripts es su capacidad para ser modificados fácilmente y ejecutados en entornos diversos. Al ser texto plano, los scripts pueden ser editados con un editor de texto y adaptados según las necesidades del usuario o del sistema en el que se están ejecutando.
+
+##  TAREA 993 18 scripts: 
+
+> ### https://asciinema.org/a/kLwWALX9iEJpWtFqSK2I25w6J (01-17)
+> ### https://asciinema.org/a/9x2LWzjUk5nA6as77U3EbCCHL (18)
