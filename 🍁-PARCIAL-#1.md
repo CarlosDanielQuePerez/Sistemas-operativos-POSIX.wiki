@@ -1,4 +1,4 @@
-## 🖥️☄️ INTRODUCCIÓN A LOS SISTEMAS POSIX 🖥️ ☄️ 
+## ♦️INTRODUCCIÓN A LOS SISTEMAS POSIX 🖥️ ☄️ 
 17 & 19/01/2024.
 
 Los sistemas POSIX, acrónimo de "Portable Operating System Interface" (Interfaz de Sistema Operativo Portátil), constituyen un conjunto de estándares desarrollados con el objetivo de promover la portabilidad entre sistemas operativos Unix. Estos estándares son definidos por el Instituto de Ingenieros Eléctricos y Electrónicos (IEEE) y la norma Open Group.
@@ -7,7 +7,7 @@ Los sistemas POSIX proporcionan una interfaz común para la programación y la e
 
 Entre los componentes clave de los sistemas POSIX se encuentran las llamadas al sistema, las utilidades de línea de comandos y las interfaces de programación de aplicaciones (API). Estos elementos forman la base para el desarrollo de aplicaciones multiplataforma, lo que ha sido esencial para la evolución de la informática moderna y la conectividad entre sistemas heterogéneos.
 
-## 👾 🛡️ BASH 👾 🛡️ 
+## ♦️BASH 👾 🛡️ 
 24 & 26/01/2024.
 
 Bash es un acrónimo que se refiere a "Bourne Again SHell". Es un intérprete de comandos y un lenguaje de scripting utilizado principalmente en sistemas operativos Unix y sistemas tipo Unix, como Linux. Bash es una mejora del shell Bourne original (sh), que es el shell estándar en muchos sistemas Unix.
@@ -16,7 +16,7 @@ Como intérprete de comandos, Bash proporciona una interfaz entre el usuario y e
 
 Bash es ampliamente utilizado en sistemas Unix y Linux debido a su versatilidad, potencia y compatibilidad con el shell Bourne original. Proporciona características como la expansión de comandos, la manipulación de variables, la redirección de entrada/salida, la ejecución condicional y bucles, lo que lo convierte en una herramienta poderosa para la administración del sistema y la automatización de tareas.
 
-## 🕵️ 📝 SCRIPTS 🕵️ 📝
+## ♦️SCRIPTS 🕵️ 📝
 31/01 & 02/02/2024
 
 Un script es un conjunto de instrucciones o comandos escritos en un lenguaje de scripting que se utiliza para realizar una tarea o conjunto de tareas específicas de manera automatizada. Los scripts son secuencias de comandos que pueden ser interpretadas o ejecutadas por un intérprete, en lugar de ser compiladas como programas tradicionales.
