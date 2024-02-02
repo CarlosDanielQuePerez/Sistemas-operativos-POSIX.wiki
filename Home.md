@@ -1,1 +1,0 @@
-# WIKI Sistemas Operativos Posix
