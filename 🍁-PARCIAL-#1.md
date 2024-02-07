@@ -25,7 +25,27 @@ Los scripts son comúnmente utilizados para automatizar procesos en sistemas inf
 
 Un aspecto clave de los scripts es su capacidad para ser modificados fácilmente y ejecutados en entornos diversos. Al ser texto plano, los scripts pueden ser editados con un editor de texto y adaptados según las necesidades del usuario o del sistema en el que se están ejecutando.
 
-##  TAREA 993 18 scripts: 
+## ♦️TAREA 993 18 scripts: 
 
 > ### https://asciinema.org/a/kLwWALX9iEJpWtFqSK2I25w6J (01-17)
 > ### https://asciinema.org/a/9x2LWzjUk5nA6as77U3EbCCHL (18)
+
+## ♦️HISTORIA DE LOS SISTEMAS POSIX :clock1: :hourglass_flowing_sand: 
+
+La historia de los sistemas POSIX se remonta a la década de 1980. POSIX es un conjunto de estándares desarrollados para garantizar la compatibilidad entre sistemas operativos UNIX y permitir la portabilidad de aplicaciones entre ellos. La necesidad de estándares surgió a medida que diferentes variantes de sistemas UNIX se desarrollaban y se volvían incompatibles entre sí.
+
+Aquí hay un resumen de los hitos importantes en la historia de los sistemas POSIX:
+
+1. **Orígenes en UNIX:** El desarrollo de UNIX comenzó en los laboratorios Bell de AT&T en la década de 1960. A medida que UNIX se extendió a otras instituciones y empresas, surgieron variantes incompatibles. La necesidad de estándares se hizo evidente.
+
+2. **IEEE POSIX:** En 1988, el Instituto de Ingenieros Eléctricos y Electrónicos (IEEE) estableció el comité IEEE 1003 para desarrollar estándares para la interfaz de sistemas operativos. Este esfuerzo resultó en la creación de la familia de estándares POSIX.
+
+3. **POSIX.1:** En 1990, se publicó el primer estándar POSIX, conocido como POSIX.1. Este estándar especifica la interfaz de línea de comandos y la interfaz de programación de aplicaciones (API) para los sistemas operativos compatibles con UNIX.
+
+4. **POSIX.1b y POSIX.1c:** Estos estándares se desarrollaron para abordar áreas específicas como la extensión de servicios para procesos, señales, semáforos, entre otros. POSIX.1b se centró en extensiones para sistemas en tiempo real, mientras que POSIX.1c abordó las funciones de procesamiento de información.
+
+5. **POSIX.2:** Publicado en 1993, este estándar amplió las funcionalidades de POSIX.1 y agregó la interfaz de línea de comandos extendida, incluyendo utilidades de shell y comandos adicionales.
+
+6. **Adopción generalizada:** A medida que los sistemas operativos basados en UNIX, como Linux y FreeBSD, ganaron popularidad, la adopción de los estándares POSIX se volvió más generalizada. Los desarrolladores comenzaron a seguir las especificaciones de POSIX para garantizar la portabilidad de sus aplicaciones entre diferentes sistemas UNIX.
+
+7. **Evolución continua:** A lo largo de los años, se han lanzado varias revisiones y extensiones de los estándares POSIX para abordar nuevas tecnologías y requisitos. Esto incluye extensiones para redes, sistemas distribuidos, y mejoras en áreas como la concurrencia y la seguridad.
