@@ -30,7 +30,7 @@ Un aspecto clave de los scripts es su capacidad para ser modificados fácilmente
 > ### https://asciinema.org/a/kLwWALX9iEJpWtFqSK2I25w6J (01-17)
 > ### https://asciinema.org/a/9x2LWzjUk5nA6as77U3EbCCHL (18)
 
-## ♦️HISTORIA DE LOS SISTEMAS POSIX 🕐 ⏳
+## ♦️HISTORIA DE LOS SISTEMAS POSIX ⏳🕒
 La historia de los sistemas POSIX se remonta a la década de 1980. POSIX es un conjunto de estándares desarrollados para garantizar la compatibilidad entre sistemas operativos UNIX y permitir la portabilidad de aplicaciones entre ellos. La necesidad de estándares surgió a medida que diferentes variantes de sistemas UNIX se desarrollaban y se volvían incompatibles entre sí.
 
 Aquí hay un resumen de los hitos importantes en la historia de los sistemas POSIX:
