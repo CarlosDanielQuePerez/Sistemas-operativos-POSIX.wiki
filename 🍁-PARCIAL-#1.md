@@ -54,9 +54,43 @@ Aquí hay un resumen de los hitos importantes en la historia de los sistemas POS
 
 7. **Evolución continua:** A lo largo de los años, se han lanzado varias revisiones y extensiones de los estándares POSIX para abordar nuevas tecnologías y requisitos. Esto incluye extensiones para redes, sistemas distribuidos, y mejoras en áreas como la concurrencia y la seguridad.
 
-## ♦️ 
+## ♦️ COMANDOS "MÁGICOS" 🖱️⌨️ 
 07 & 09/02/2024
+> (Repaso)
+* `` ls ``: Lista los archivos y directorios en el directorio actual.
+* `` cd ``: Cambia el directorio actual.
+* `` pwd ``: Muestra la ruta del directorio actual.
+* `` mkdir ``: Crea un nuevo directorio.
+* `` rm ``: Elimina archivos o directorios.
+* `` cp ``: Copia archivos o directorios.
+* `` mv ``: Mueve o renombra archivos o directorios.
+* `` cat ``: Muestra el contenido de un archivo.
+*  `` grep ``: Busca patrones en archivos.
+* `` echo ``: Imprime texto en la pantalla.
+* `` chmod ``: Cambia los permisos de archivos o directorios.
+* `` chown ``: Cambia el propietario de archivos o directorios.
+* `` sudo ``: Ejecuta un comando con privilegios de superusuario.
+* `` ps ``: Muestra los procesos en ejecución.
+* `` kill ``: Termina un proceso.
+* `` ssh ``: Inicia una sesión segura en un servidor remoto.
+* `` wget ``: Descarga archivos desde internet.
+* `` tar ``: Crea o extrae archivos comprimidos.
+* `` df ``: Muestra el espacio en disco disponible.
+* `` history ``: Muestra el historial de comandos utilizados.
 
-## ♦️
-14 & 26/02/2024
+## ♦️ TUBERÍAS 🍄 🌟 
+14 & 16/02/2024
+
+Las tuberías, representadas por el símbolo `` | `` pipe son una característica poderosa que te permite combinar la salida de un comando con la entrada de otro. Esto significa que puedes tomar el resultado de un comando y pasarlo como entrada a otro comando, permitiendo así la creación de cadenas de comandos complejas y potentes.
+
+``cat archivo.txt | grep "patrón" | sort | uniq`` 
+
+Este comando lee el contenido del archivo archivo.txt, filtra las líneas que contienen el patrón especificado, luego ordena las líneas y finalmente elimina las líneas duplicadas.
+
+♦️COMANDO HECHO EN CLASE: 
+
+> ``grep -E "[7-9]|10" lista.txt | wc``
+
+
+
 
