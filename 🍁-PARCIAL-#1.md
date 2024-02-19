@@ -1,3 +1,8 @@
+## ♦️DESCRIPCIÓN GENEREAL 🗺️🥇
+Como parte de un proyecto académico, esta sección tiene como objetivo ampliar, explicar y detallar los conceptos abordados en clase para garantizar una completa comprensión y registro de cada sesión. Además, servirá como plataforma para la entrega de algunas de las tareas asignadas durante el curso. La intención es organizar toda la información en períodos de dos clases (semanalmente) para facilitar la gestión y comprensión de los contenidos. 
+
+![image](https://github.com/CarlosDanielQuePerez/Sistemas-operativos-POSIX/assets/157556648/50da4cac-368e-4a29-8866-1bb9f98c3664)
+
 ## ♦️INTRODUCCIÓN A LOS SISTEMAS POSIX 🖥️ ☄️ 
 17 & 19/01/2024.
 
@@ -48,3 +53,10 @@ Aquí hay un resumen de los hitos importantes en la historia de los sistemas POS
 6. **Adopción generalizada:** A medida que los sistemas operativos basados en UNIX, como Linux y FreeBSD, ganaron popularidad, la adopción de los estándares POSIX se volvió más generalizada. Los desarrolladores comenzaron a seguir las especificaciones de POSIX para garantizar la portabilidad de sus aplicaciones entre diferentes sistemas UNIX.
 
 7. **Evolución continua:** A lo largo de los años, se han lanzado varias revisiones y extensiones de los estándares POSIX para abordar nuevas tecnologías y requisitos. Esto incluye extensiones para redes, sistemas distribuidos, y mejoras en áreas como la concurrencia y la seguridad.
+
+## ♦️ 
+07 & 09/02/2024
+
+## ♦️
+14 & 26/02/2024
+
